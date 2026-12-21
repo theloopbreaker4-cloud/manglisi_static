@@ -10,7 +10,7 @@
   "lang": "en",
   "icons": [
     {
-      "src": "assets/favicon.svg",
+      "src": "assets/favicon.svg?v=3",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
