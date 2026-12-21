@@ -47,8 +47,8 @@
 </defs>
 </svg>
 <header class="site-header site-header--simple"><div class="container header-inner">
-  <a href="../../" class="brand" aria-label="Manglisi.vip — Cottage Tati"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-house" d="M20 3 36 15v22H4V15z"/><path class="mark-tree" d="M20 9.5l6 8.5h-3l5.5 7h-4L30 32H10l5.5-7h-4l5.5-7h-3zM18.5 32h3v3h-3z"/></svg><span class="brand-text"><span class="brand-name">Manglisi</span><span class="brand-sub">Cottage Tati</span></span></a>
-  <nav class="main-nav"><a href="../../">← Головна</a><a href="./">Блог</a></nav>
+  <a href="/uk/" class="brand" aria-label="Manglisi.vip — Cottage Tati"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-house" d="M20 3 36 15v22H4V15z"/><path class="mark-tree" d="M20 9.5l6 8.5h-3l5.5 7h-4L30 32H10l5.5-7h-4l5.5-7h-3zM18.5 32h3v3h-3z"/></svg><span class="brand-text"><span class="brand-name">Manglisi</span><span class="brand-sub">Cottage Tati</span></span></a>
+  <nav class="main-nav"><a href="/uk/">← Головна</a><a href="./">Блог</a></nav>
   <div class="header-tools">
     <div class="lang-dropdown">
       <button type="button" class="lang-trigger" aria-expanded="false" aria-haspopup="listbox" aria-label="Language">
@@ -142,8 +142,7 @@
         if (TRANSLATED.indexOf(lang) !== -1) {
           location.href = pageRelativeFor(lang);
         } else {
-          var prefix = currentLang === 'ru' ? '../' : '../../';
-          location.href = prefix + 'index.html?lang=' + lang;
+          location.href = '/' + lang + '/';
         }
       }, true);
     });

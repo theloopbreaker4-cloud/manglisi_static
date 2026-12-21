@@ -4,5 +4,5 @@ Phone: +995 597 05 11 25
 Location: Manglisi, Tetritskaro, Georgia
 
 /* SITE */
-Last update: 2026/05/10
-Languages: Russian, English, Georgian, Ukrainian, Belarusian, Azerbaijani, Armenian
+Last update: 2026/12/21
+Languages: English, Russian, Georgian, Ukrainian, Belarusian, Azerbaijani, Armenian, German, French, Spanish

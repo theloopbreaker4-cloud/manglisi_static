@@ -12,9 +12,9 @@ Plain static site — no build step required, no framework. Just HTML, CSS, vani
 
 - HTML5 + semantic markup
 - CSS variables, custom properties, animations
-- Vanilla JS (i18n, lightbox, language dropdown)
+- Vanilla JS (lightbox, language menu, theme)
 - Inline SVG (logo, icons, flags, animated background)
-- 7 languages (RU, EN, KA, UK, BE, AZ, HY)
+- Home page in 10 languages, each a real static page: `/` (EN), `/ru/`, `/ka/`, `/uk/`, `/be/`, `/az/`, `/hy/`, `/de/`, `/fr/`, `/es/`
 - Multilingual blog with hreflang
 - Open Graph PNG previews
 - JSON-LD structured data (LodgingBusiness)
@@ -24,7 +24,7 @@ Plain static site — no build step required, no framework. Just HTML, CSS, vani
 
 ```
 /
-├── index.html              # Homepage (i18n via JS)
+├── index.html              # English home page AND the template for the language pages (keeps data-i18n marks)
 ├── 404.html                # Custom 404
 ├── sitemap.xml             # 70+ URLs across all languages
 ├── robots.txt
@@ -34,8 +34,8 @@ Plain static site — no build step required, no framework. Just HTML, CSS, vani
 │
 ├── assets/
 │   ├── style.css           # Single stylesheet (design tokens, light + dark)
-│   ├── i18n.js             # Translations for homepage (10 languages)
-│   ├── app.js              # Homepage logic (language, theme, gallery)
+│   ├── i18n.js             # Home page texts, 10 languages (build source, not loaded by the browser)
+│   ├── app.js              # Home page logic (language menu, theme, gallery)
 │   ├── theme.js            # Light/dark switch for blog and 404 pages
 │   ├── favicon.svg         # Mark: house with a pine
 │   ├── logo.svg            # Brand logo (light bg)
@@ -55,6 +55,18 @@ Plain static site — no build step required, no framework. Just HTML, CSS, vani
     │   ├── index.html
     │   └── <article>.html  # 9 articles per language
 ```
+
+## Home page in every language
+
+The language pages are generated, do not edit `<lang>/index.html` by hand.
+
+1. Change the layout in `index.html` (English; elements carry `data-i18n` / `data-i18n-attr` marks) or the texts in `assets/i18n.js` and `assets/i18n-seo.js` (titles, descriptions, photo descriptions).
+2. Run `node d:/Works/tools/manglisi-build-home.mjs` — it rewrites `index.html`, the nine `<lang>/index.html` pages (title, description, canonical, hreflang, Open Graph, schema.org with FAQ) and `sitemap.xml`.
+3. Previews for social networks: `node d:/Works/tools/manglisi-art/build-og.mjs home`.
+4. Check: `python -m http.server 8765` in this folder, then `node d:/Works/tools/manglisi-smoke.mjs`.
+5. After deploy tell the search engines: `node d:/Works/tools/manglisi-indexnow.mjs` (the 32-character `.txt` file in the root is the IndexNow key, keep it).
+
+`/` sends a visitor to their language once (saved choice, then browser language); search robots stay on the English page. `llms.txt` holds the facts for AI assistants — keep it in step with the site.
 
 ## Local preview
 

@@ -321,7 +321,7 @@ html[lang="ka"] h2, html[lang="hy"] h2 { font-size: clamp(1.6rem, 2.9vw, 2.35rem
 .lang-menu .lang-btn .flag { width: 22px; height: 15px; }
 .lang-menu .lang-btn span:first-of-type { flex: 1; }
 .lang-menu .lang-code-mini { font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.06em; color: var(--muted); }
-.lang-menu .lang-btn:hover { background: var(--sunk); }
+.lang-menu .lang-btn:hover { background: var(--sunk); color: var(--ink); }
 .lang-menu .lang-btn.active { background: var(--sunk); font-weight: 600; }
 
 .theme-toggle {

@@ -4,8 +4,6 @@
 
   const STORAGE_KEY = 'manglisi-lang';
   const THEME_KEY = 'manglisi-theme';
-  const SUPPORTED = ['ru', 'en', 'ka', 'uk', 'be', 'az', 'hy', 'de', 'fr', 'es'];
-  const DEFAULT_LANG = 'en';
 
   // ─── Theme (light/dark) ─────────────────────────────────────────
   // Priority: 1) OS prefers-color-scheme, 2) localStorage (only if user toggled)
@@ -59,95 +57,6 @@
   // Apply theme ASAP (before DOMContentLoaded) to avoid flash
   applyTheme(detectTheme(), false);
 
-  function detectLang() {
-    // 1. Explicit URL override (?lang=xx) wins
-    const url = new URLSearchParams(location.search).get('lang');
-    if (url && SUPPORTED.includes(url)) return url;
-    // 2. User's prior choice
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored && SUPPORTED.includes(stored)) return stored;
-    // 3. OS / browser locale — try navigator.languages first, then navigator.language
-    const candidates = []
-      .concat(Array.isArray(navigator.languages) ? navigator.languages : [])
-      .concat(navigator.language ? [navigator.language] : []);
-    for (const raw of candidates) {
-      const code = String(raw || '').slice(0, 2).toLowerCase();
-      if (SUPPORTED.includes(code)) return code;
-    }
-    // 4. Fallback
-    return DEFAULT_LANG;
-  }
-
-  function getKey(obj, path) {
-    return path.split('.').reduce((o, k) => (o && o[k] != null ? o[k] : null), obj);
-  }
-
-  function applyLang(lang) {
-    if (!window.I18N || !window.I18N[lang]) lang = DEFAULT_LANG;
-    const dict = window.I18N[lang];
-    document.documentElement.lang = lang;
-    document.documentElement.setAttribute('data-lang', lang);
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.getAttribute('data-i18n');
-      const val = getKey(dict, key);
-      if (val != null) {
-        if (typeof val === 'string' && val.indexOf('<br') !== -1) {
-          el.innerHTML = val;
-        } else {
-          el.textContent = val;
-        }
-      }
-    });
-    document.querySelectorAll('[data-i18n-attr]').forEach((el) => {
-      const spec = el.getAttribute('data-i18n-attr');
-      spec.split(';').forEach((pair) => {
-        const [attr, key] = pair.split(':').map((s) => s.trim());
-        const val = getKey(dict, key);
-        if (val != null) el.setAttribute(attr, val);
-      });
-    });
-    document.querySelectorAll('.lang-btn').forEach((b) => {
-      b.classList.toggle('active', b.dataset.lang === lang);
-    });
-    updateLangTrigger(lang);
-    updateBlogLinks(lang);
-    localStorage.setItem(STORAGE_KEY, lang);
-  }
-
-  // Blog folders we have translated articles for (DE/FR/ES fallback to EN)
-  const BLOG_LANGS = ['en', 'ka', 'uk', 'be', 'az', 'hy'];
-  function blogPrefix(lang) {
-    if (lang === 'ru') return 'blog/';          // RU is canonical (root)
-    if (BLOG_LANGS.includes(lang)) return 'blog/' + lang + '/';
-    return 'blog/en/';                            // de/fr/es fallback to English
-  }
-  function updateBlogLinks(lang) {
-    const prefix = blogPrefix(lang);
-    document.querySelectorAll('a[href^="blog/"]').forEach((a) => {
-      const original = a.getAttribute('data-blog-href') || a.getAttribute('href');
-      // Store original RU path once
-      if (!a.hasAttribute('data-blog-href')) {
-        a.setAttribute('data-blog-href', original);
-      }
-      // Strip 'blog/' (and possible lang dir) from original, then re-prefix
-      const slug = original.replace(/^blog\/(?:[a-z]{2}\/)?/, '');
-      a.setAttribute('href', prefix + slug);
-    });
-  }
-
-  function updateLangTrigger(lang) {
-    const trigger = document.querySelector('.lang-trigger');
-    if (!trigger) return;
-    const flag = trigger.querySelector('.flag use');
-    const code = trigger.querySelector('.lang-code');
-    if (flag) {
-      // Use in-document fragment ref (works with inlined sprite)
-      flag.setAttribute('href', `#f-${lang}`);
-      flag.setAttributeNS('http://www.w3.org/1999/xlink', 'xlink:href', `#f-${lang}`);
-    }
-    if (code) code.textContent = lang.toUpperCase();
-  }
-
   function bindLangDropdown() {
     const trigger = document.querySelector('.lang-trigger');
     const menu = document.querySelector('.lang-menu');
@@ -167,10 +76,11 @@
       if (menu.hidden) open(); else close();
     });
 
-    menu.querySelectorAll('.lang-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        applyLang(btn.dataset.lang);
-        close();
+    // Each language is a separate page: remember the choice and keep the visitor on the same section
+    menu.querySelectorAll('.lang-btn').forEach((a) => {
+      a.addEventListener('click', () => {
+        try { localStorage.setItem(STORAGE_KEY, a.dataset.lang); } catch (e) {}
+        if (location.hash) a.setAttribute('href', a.getAttribute('href').split('#')[0] + location.hash);
       });
     });
 
@@ -277,7 +187,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    applyLang(detectLang());
     bindLangDropdown();
     bindMenuToggle();
     bindLightbox();
