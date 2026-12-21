@@ -61,7 +61,7 @@ window.I18N = {
     howto: {
       car: "На машине",
       car_d: "63 км от Тбилиси по трассе через Коджори — около 1 часа 15 минут.",
-      route: "<strong>Маршрут 1:</strong> Тбилиси → Коджори → Цалка → Манглиси<br><strong>Маршрут 2:</strong> Тбилиси → Орбети → Дидгори → Тонети → Манглиси",
+      route: "<strong>Маршрут 1:</strong> Тбилиси → Коджори → Манглиси<br><strong>Маршрут 2:</strong> Тбилиси → Орбети → Дидгори → Тонети → Манглиси",
       taxi: "Такси и трансфер",
       taxi_d: "Можем помочь организовать трансфер из аэропорта или из города.",
       open_map: "Открыть карту"
@@ -189,7 +189,7 @@ window.I18N = {
     howto: {
       car: "By car",
       car_d: "About 1 hour 15 minutes by car. Two scenic routes: via Kojori (the main road) or via Orbeti and Didgori — through history.",
-      route: "<strong>Route 1:</strong> Tbilisi → Kojori → Tsalka → Manglisi<br><strong>Route 2:</strong> Tbilisi → Orbeti → Didgori → Toneti → Manglisi",
+      route: "<strong>Route 1:</strong> Tbilisi → Kojori → Manglisi<br><strong>Route 2:</strong> Tbilisi → Orbeti → Didgori → Toneti → Manglisi",
       taxi: "Taxi and transfer",
       taxi_d: "We can arrange a transfer from the airport or city.",
       open_map: "Open map"
@@ -317,7 +317,7 @@ window.I18N = {
     howto: {
       car: "მანქანით",
       car_d: "63 კმ თბილისიდან კოჯორზე გავლით — დაახლოებით 1 საათი 15 წუთი.",
-      route: "<strong>მარშრუტი 1:</strong> თბილისი → კოჯორი → წალკა → მანგლისი<br><strong>მარშრუტი 2:</strong> თბილისი → ორბეთი → დიდგორი → თონეთი → მანგლისი",
+      route: "<strong>მარშრუტი 1:</strong> თბილისი → კოჯორი → მანგლისი<br><strong>მარშრუტი 2:</strong> თბილისი → ორბეთი → დიდგორი → თონეთი → მანგლისი",
       taxi: "ტაქსი და ტრანსფერი",
       taxi_d: "შეგვიძლია მოვაწყოთ ტრანსფერი აეროპორტიდან ან ქალაქიდან.",
       open_map: "რუკის გახსნა"
@@ -445,7 +445,7 @@ window.I18N = {
     howto: {
       car: "Автомобілем",
       car_d: "63 км від Тбілісі через Коджорі — близько 1 години 15 хвилин.",
-      route: "<strong>Маршрут 1:</strong> Тбілісі → Коджорі → Цалка → Манглісі<br><strong>Маршрут 2:</strong> Тбілісі → Орбеті → Дідгорі → Тонеті → Манглісі",
+      route: "<strong>Маршрут 1:</strong> Тбілісі → Коджорі → Манглісі<br><strong>Маршрут 2:</strong> Тбілісі → Орбеті → Дідгорі → Тонеті → Манглісі",
       taxi: "Таксі та трансфер",
       taxi_d: "Допоможемо організувати трансфер з аеропорту або з міста.",
       open_map: "Відкрити мапу"
@@ -573,7 +573,7 @@ window.I18N = {
     howto: {
       car: "На машыне",
       car_d: "63 км ад Тбілісі праз Каджоры — каля 1 гадзіны 15 хвілін.",
-      route: "<strong>Маршрут 1:</strong> Тбілісі → Каджоры → Цалка → Манглісі<br><strong>Маршрут 2:</strong> Тбілісі → Орбеці → Дзідгоры → Танеці → Манглісі",
+      route: "<strong>Маршрут 1:</strong> Тбілісі → Каджоры → Манглісі<br><strong>Маршрут 2:</strong> Тбілісі → Орбеці → Дзідгоры → Танеці → Манглісі",
       taxi: "Таксі і трансфер",
       taxi_d: "Дапаможам арганізаваць трансфер з аэрапорта ці з горада.",
       open_map: "Адкрыць мапу"
@@ -701,7 +701,7 @@ window.I18N = {
     howto: {
       car: "Maşınla",
       car_d: "Tbilisidən Kocori vasitəsilə 63 km — təxminən 1 saat 15 dəqiqə.",
-      route: "<strong>Marşrut 1:</strong> Tbilisi → Kocori → Tsalka → Manqlisi<br><strong>Marşrut 2:</strong> Tbilisi → Orbeti → Didqori → Toneti → Manqlisi",
+      route: "<strong>Marşrut 1:</strong> Tbilisi → Kocori → Manqlisi<br><strong>Marşrut 2:</strong> Tbilisi → Orbeti → Didqori → Toneti → Manqlisi",
       taxi: "Taksi və transfer",
       taxi_d: "Aeroportdan və ya şəhərdən transfer təşkil edə bilərik.",
       open_map: "Xəritəni aç"
@@ -829,7 +829,7 @@ window.I18N = {
     howto: {
       car: "Մեքենայով",
       car_d: "Թբիլիսիից Կոջորիով 63 կմ — մոտ 1 ժամ 15 րոպե։",
-      route: "<strong>Երթուղի 1:</strong> Թբիլիսի → Կոջորի → Ծալկա → Մանգլիսի<br><strong>Երթուղի 2:</strong> Թբիլիսի → Օրբեթի → Դիդգորի → Թոնեթի → Մանգլիսի",
+      route: "<strong>Երթուղի 1:</strong> Թբիլիսի → Կոջորի → Մանգլիսի<br><strong>Երթուղի 2:</strong> Թբիլիսի → Օրբեթի → Դիդգորի → Թոնեթի → Մանգլիսի",
       taxi: "Տաքսի և տրանսֆեր",
       taxi_d: "Կարող ենք կազմակերպել տրանսֆեր օդանավակայանից կամ քաղաքից։",
       open_map: "Բացել քարտեզը"
@@ -957,7 +957,7 @@ window.I18N = {
     howto: {
       car: "Mit dem Auto",
       car_d: "Etwa 1 Stunde 15 Minuten mit dem Auto. Zwei landschaftlich reizvolle Routen: über Kojori (Hauptstraße) oder über Orbeti und Didgori — durch Geschichte.",
-      route: "<strong>Route 1:</strong> Tiflis → Kojori → Tsalka → Manglisi<br><strong>Route 2:</strong> Tiflis → Orbeti → Didgori → Toneti → Manglisi",
+      route: "<strong>Route 1:</strong> Tiflis → Kojori → Manglisi<br><strong>Route 2:</strong> Tiflis → Orbeti → Didgori → Toneti → Manglisi",
       taxi: "Taxi und Transfer",
       taxi_d: "Wir können einen Transfer vom Flughafen oder aus der Stadt organisieren.",
       open_map: "Karte öffnen"
@@ -1085,7 +1085,7 @@ window.I18N = {
     howto: {
       car: "En voiture",
       car_d: "Environ 1 heure 15 minutes en voiture. Deux itinéraires pittoresques : via Kojori (route principale) ou via Orbeti et Didgori — à travers l'histoire.",
-      route: "<strong>Itinéraire 1 :</strong> Tbilissi → Kojori → Tsalka → Manglisi<br><strong>Itinéraire 2 :</strong> Tbilissi → Orbeti → Didgori → Toneti → Manglisi",
+      route: "<strong>Itinéraire 1 :</strong> Tbilissi → Kojori → Manglisi<br><strong>Itinéraire 2 :</strong> Tbilissi → Orbeti → Didgori → Toneti → Manglisi",
       taxi: "Taxi et transfert",
       taxi_d: "Nous pouvons organiser un transfert depuis l'aéroport ou la ville.",
       open_map: "Ouvrir la carte"
@@ -1213,7 +1213,7 @@ window.I18N = {
     howto: {
       car: "En coche",
       car_d: "Aproximadamente 1 hora 15 minutos en coche. Dos rutas escénicas: vía Kojori (carretera principal) o vía Orbeti y Didgori — a través de la historia.",
-      route: "<strong>Ruta 1:</strong> Tbilisi → Kojori → Tsalka → Manglisi<br><strong>Ruta 2:</strong> Tbilisi → Orbeti → Didgori → Toneti → Manglisi",
+      route: "<strong>Ruta 1:</strong> Tbilisi → Kojori → Manglisi<br><strong>Ruta 2:</strong> Tbilisi → Orbeti → Didgori → Toneti → Manglisi",
       taxi: "Taxi y traslado",
       taxi_d: "Podemos organizar un traslado desde el aeropuerto o la ciudad.",
       open_map: "Abrir mapa"
