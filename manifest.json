@@ -4,12 +4,32 @@
   "description": "Cozy cottage rental in Manglisi resort, 63 km from Tbilisi, Georgia",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fdf8f0",
-  "theme_color": "#3d2a1a",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
   "orientation": "portrait-primary",
-  "lang": "ru",
+  "lang": "en",
   "icons": [
-    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ],
-  "categories": ["travel", "lifestyle"]
+  "categories": [
+    "travel",
+    "lifestyle"
+  ]
 }

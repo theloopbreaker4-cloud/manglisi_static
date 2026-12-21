@@ -1,144 +1,51 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
+<script>(function(){try{var t=localStorage.getItem("manglisi-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);}else if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#2d4a2a">
+<meta name="theme-color" content="#f6f3ec">
 <meta name="robots" content="noindex">
-<title>404 — Заблудились в горах · Manglisi.VIP</title>
-<meta name="description" content="Эта страница потерялась где-то в сосновом лесу. Вернитесь на главную или загляните в блог.">
+<title>404 — Page not found · Manglisi.VIP</title>
+<meta name="description" content="This page does not exist. Go back to the home page or read the blog.">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
-<style>
-  .err-page {
-    min-height: calc(100vh - 80px);
-    display: flex; align-items: center; justify-content: center;
-    padding: 40px 24px;
-  }
-  .err-card {
-    max-width: 720px; width: 100%;
-    text-align: center;
-    background: #fff;
-    border: 1px solid var(--c-line);
-    border-radius: var(--r-lg);
-    padding: 48px 36px;
-    box-shadow: var(--c-shadow-h);
-  }
-  .err-illu { width: 240px; height: auto; margin: 0 auto 18px; display: block; }
-  .err-code {
-    font-family: var(--serif);
-    font-size: clamp(4rem, 10vw, 6rem);
-    line-height: 1;
-    color: var(--c-pine);
-    margin: 0 0 12px;
-    letter-spacing: -0.04em;
-  }
-  .err-title {
-    font-family: var(--serif);
-    font-size: clamp(1.4rem, 3vw, 1.9rem);
-    color: var(--c-ink);
-    margin: 0 0 12px;
-  }
-  .err-lead {
-    color: var(--c-ink-soft);
-    font-size: 1.05rem;
-    max-width: 520px;
-    margin: 0 auto 28px;
-  }
-  .err-cta { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-  .err-quote {
-    margin-top: 28px;
-    padding-top: 22px;
-    border-top: 1px solid var(--c-line);
-    font-style: italic;
-    color: var(--c-muted);
-    font-family: var(--serif);
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&family=Onest:wght@400..600&family=Noto+Serif+Georgian:wght@400..600&family=Noto+Sans+Georgian:wght@400..600&family=Noto+Serif+Armenian:wght@400..600&family=Noto+Sans+Armenian:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=20261221">
 </head>
 <body>
 
-<div class="bg-layer" aria-hidden="true">
-  <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
-    <defs>
-      <linearGradient id="bg-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4f9"/><stop offset="0.4" stop-color="#cfe6ed"/><stop offset="1" stop-color="#a8d4b8"/></linearGradient>
-      <linearGradient id="bg-mfar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fc4a3"/><stop offset="1" stop-color="#6a9a72"/></linearGradient>
-      <linearGradient id="bg-mmid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aaa7e"/><stop offset="1" stop-color="#4a7a52"/></linearGradient>
-      <linearGradient id="bg-mnear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a8a5e"/><stop offset="1" stop-color="#3a5a3e"/></linearGradient>
-      <linearGradient id="bg-mfront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d5a36"/><stop offset="1" stop-color="#2a4226"/></linearGradient>
-    </defs>
-    <rect width="1920" height="1080" fill="url(#bg-sky)"/>
-    <circle class="bg-sun" cx="340" cy="180" r="60" fill="#fff8e0" opacity="0.75"/>
-    <path d="M0 580 L160 460 L320 520 L500 420 L680 500 L860 430 L1040 520 L1240 440 L1420 500 L1620 440 L1800 510 L1920 470 L1920 700 L0 700 Z" fill="url(#bg-mfar)" opacity="0.85"/>
-    <path d="M0 700 L160 600 L320 670 L500 560 L700 660 L880 580 L1060 670 L1260 580 L1460 670 L1660 590 L1860 660 L1920 620 L1920 800 L0 800 Z" fill="url(#bg-mmid)" opacity="0.92"/>
-    <path d="M0 800 L140 700 L300 780 L480 680 L680 770 L860 700 L1060 780 L1260 700 L1460 780 L1660 700 L1860 780 L1920 740 L1920 900 L0 900 Z" fill="url(#bg-mnear)"/>
-    <path d="M0 900 L1920 900 L1920 1080 L0 1080 Z" fill="url(#bg-mfront)"/>
-  </svg>
-</div>
-
-<header class="site-header">
+<header class="site-header site-header--simple">
   <div class="container header-inner">
-    <a href="/" class="brand">
-      <svg class="brand-logo" viewBox="0 0 240 60" aria-hidden="true">
-        <defs>
-          <linearGradient id="lg-mtn-h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d490"/><stop offset="1" stop-color="#5a8a4a"/></linearGradient>
-          <linearGradient id="lg-sky-h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe8c5"/><stop offset="1" stop-color="#e89b5a"/></linearGradient>
-        </defs>
-        <circle cx="32" cy="30" r="26" fill="url(#lg-sky-h)"/>
-        <path d="M6 44 L18 26 L26 36 L36 20 L50 44 Z" fill="url(#lg-mtn-h)"/>
-        <g fill="#2a4226">
-          <path d="M40 44 L40 30 L36 30 L40 25 L37 25 L41 19 L45 25 L42 25 L46 30 L42 30 L42 44 Z"/>
-          <path d="M22 44 L22 34 L19 34 L22 30 L20 30 L23 25 L26 30 L24 30 L27 34 L24 34 L24 44 Z"/>
-        </g>
-        <circle cx="32" cy="30" r="26" fill="none" stroke="#fff" stroke-width="2" opacity="0.4"/>
-        <text x="68" y="34" font-family="'Playfair Display','Georgia',serif" font-size="22" font-weight="700" fill="#ffffff">Manglisi</text>
-        <text x="68" y="50" font-family="'Manrope',sans-serif" font-size="9" fill="#a8d490" letter-spacing="2.5">.VIP &#183; COTTAGE TATI</text>
-      </svg>
+    <a href="/" class="brand" aria-label="Manglisi.vip — Cottage Tati">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="mark-house" d="M20 3 36 15v22H4V15z"/><path class="mark-tree" d="M20 9.5l6 8.5h-3l5.5 7h-4L30 32H10l5.5-7h-4l5.5-7h-3zM18.5 32h3v3h-3z"/></svg>
+      <span class="brand-text"><span class="brand-name">Manglisi</span><span class="brand-sub">Cottage Tati</span></span>
     </a>
     <nav class="main-nav">
-      <a href="/">Главная</a>
-      <a href="/blog/">Блог</a>
-      <a href="/#contact">Контакты</a>
+      <a href="/" data-t="home">Home</a>
+      <a href="/blog/" data-t="blog">Blog</a>
+      <a href="/#contact" data-t="contact">Contact</a>
     </nav>
+    <div class="header-tools">
+      <button type="button" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main>
-  <div class="err-page">
-    <div class="err-card">
-      <svg class="err-illu" viewBox="0 0 240 200" aria-hidden="true">
-        <defs>
-          <linearGradient id="e-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe8c5"/><stop offset="1" stop-color="#e89b5a"/></linearGradient>
-          <linearGradient id="e-tree" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aaa7e"/><stop offset="1" stop-color="#2a4226"/></linearGradient>
-        </defs>
-        <circle cx="120" cy="100" r="90" fill="url(#e-sky)"/>
-        <circle cx="160" cy="65" r="14" fill="#fff5d8" opacity="0.85"/>
-        <path d="M30 150 L70 90 L100 130 L140 70 L180 130 L210 110 L240 150 Z" fill="#5a8a5e" opacity="0.6"/>
-        <path d="M30 170 L80 110 L120 140 L160 100 L200 140 L240 130 L240 200 L0 200 Z" fill="url(#e-tree)"/>
-        <g fill="#1a3318">
-          <path d="M55 175 L55 155 L50 155 L55 145 L52 145 L58 132 L64 145 L60 145 L66 155 L60 155 L60 175 Z"/>
-          <path d="M170 178 L170 158 L165 158 L170 148 L167 148 L173 134 L179 148 L174 148 L181 158 L174 158 L174 178 Z"/>
-        </g>
-        <g transform="translate(120 145)">
-          <circle cx="0" cy="-20" r="6" fill="#f4d28a"/>
-          <rect x="-7" y="-14" width="14" height="20" rx="2" fill="#c97a3a"/>
-          <rect x="-3" y="6" width="2.5" height="10" fill="#3d2a1a"/>
-          <rect x="0.5" y="6" width="2.5" height="10" fill="#3d2a1a"/>
-          <rect x="-12" y="-8" width="3" height="18" fill="#7a4a1a"/>
-        </g>
-      </svg>
-
+  <div class="container err-page">
+    <div>
       <p class="err-code">404</p>
-      <h1 class="err-title">Кажется, эта страница заблудилась в лесу</h1>
-      <p class="err-lead">Тропа, по которой вы шли, привела не туда. Не страшно — у нас есть карта. Вернитесь на главную или загляните в блог: там тихо, тепло, и про сосны.</p>
+      <h1 class="err-title" data-t="title">This page got lost in the forest</h1>
+      <p class="err-lead" data-t="lead">The path you followed leads nowhere. Go back to the home page or read the blog about Manglisi.</p>
       <div class="err-cta">
-        <a class="btn btn-primary" href="/">На главную</a>
-        <a class="btn btn-ghost" href="/blog/">В блог</a>
+        <a class="btn btn-primary" href="/" data-t="home_btn">Home page</a>
+        <a class="btn btn-ghost" href="/blog/" data-t="blog_btn">Blog</a>
       </div>
-      <p class="err-quote">«Не все, кто блуждают, — потеряны.» — Дж. Р. Р. Толкин</p>
     </div>
   </div>
 </main>
@@ -146,9 +53,29 @@
 <footer class="site-footer">
   <div class="container">
     <p>© 2026 Manglisi.vip · Cottage Tati</p>
-    <p class="muted">Бронирование: <a href="tel:+995597051125">+995 597 05 11 25</a></p>
+    <p class="muted"><a href="tel:+995597051125">+995 597 05 11 25</a></p>
   </div>
 </footer>
 
+<script>
+(function () {
+  var T = {
+    ru: { home: 'Главная', blog: 'Блог', contact: 'Контакты', title: 'Эта страница заблудилась в лесу', lead: 'Тропа, по которой вы шли, никуда не ведёт. Вернитесь на главную или загляните в блог о Манглиси.', home_btn: 'На главную', blog_btn: 'Блог' },
+    ka: { home: 'მთავარი', blog: 'ბლოგი', contact: 'კონტაქტი', title: 'ეს გვერდი ტყეში დაიკარგა', lead: 'ბილიკი, რომელსაც მიჰყვებოდით, არსად მიდის. დაბრუნდით მთავარ გვერდზე ან წაიკითხეთ ბლოგი მანგლისზე.', home_btn: 'მთავარი გვერდი', blog_btn: 'ბლოგი' },
+    uk: { home: 'Головна', blog: 'Блог', contact: 'Контакти', title: 'Ця сторінка заблукала в лісі', lead: 'Стежка, якою ви йшли, нікуди не веде. Поверніться на головну або загляньте в блог про Манглісі.', home_btn: 'На головну', blog_btn: 'Блог' }
+  };
+  var lang = null;
+  try { lang = localStorage.getItem('manglisi-lang'); } catch (e) {}
+  if (!lang) lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+  var d = T[lang];
+  if (!d) return;
+  document.documentElement.lang = lang;
+  document.querySelectorAll('[data-t]').forEach(function (el) {
+    var v = d[el.getAttribute('data-t')];
+    if (v) el.textContent = v;
+  });
+})();
+</script>
+<script src="/assets/theme.js?v=20261221"></script>
 </body>
 </html>

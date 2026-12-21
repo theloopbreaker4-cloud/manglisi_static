@@ -125,6 +125,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Все права защищены",
       made: "Сделано с любовью к горам"
     },
+    facts: { tbilisi: "от Тбилиси", alt: "над уровнем моря", pine: "до сосновой рощи", rating: "рейтинг на Google Maps", inside: "В доме", photo: "Фото" },
     units: { km: "км", m: "м" }
   },
 
@@ -252,6 +253,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — All rights reserved",
       made: "Made with love for the mountains"
     },
+    facts: { tbilisi: "from Tbilisi", alt: "above sea level", pine: "to the pine grove", rating: "rating on Google Maps", inside: "In the house", photo: "Photo" },
     units: { km: "km", m: "m" }
   },
 
@@ -379,6 +381,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — ყველა უფლება დაცულია",
       made: "მთებისადმი სიყვარულით შექმნილი"
     },
+    facts: { tbilisi: "თბილისიდან", alt: "ზღვის დონიდან", pine: "ფიჭვნარამდე", rating: "რეიტინგი Google Maps-ზე", inside: "სახლში", photo: "ფოტო" },
     units: { km: "კმ", m: "მ" }
   },
 
@@ -506,6 +509,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Усі права захищені",
       made: "Створено з любов'ю до гір"
     },
+    facts: { tbilisi: "від Тбілісі", alt: "над рівнем моря", pine: "до соснового гаю", rating: "рейтинг на Google Maps", inside: "У будинку", photo: "Фото" },
     units: { km: "км", m: "м" }
   },
 
@@ -633,6 +637,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Усе правы абаронены",
       made: "Зроблена з любоўю да гор"
     },
+    facts: { tbilisi: "ад Тбілісі", alt: "над узроўнем мора", pine: "да сасновага гаю", rating: "рэйтынг на Google Maps", inside: "У доме", photo: "Фота" },
     units: { km: "км", m: "м" }
   },
 
@@ -760,6 +765,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Bütün hüquqlar qorunur",
       made: "Dağlara olan sevgi ilə hazırlanıb"
     },
+    facts: { tbilisi: "Tbilisidən", alt: "dəniz səviyyəsindən", pine: "şam meşəsinə qədər", rating: "Google Maps reytinqi", inside: "Evdə", photo: "Foto" },
     units: { km: "km", m: "m" }
   },
 
@@ -887,6 +893,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Բոլոր իրավունքները պաշտպանված են",
       made: "Ստեղծված է լեռների հանդեպ սիրով"
     },
+    facts: { tbilisi: "Թբիլիսիից", alt: "ծովի մակարդակից", pine: "մինչև սոճուտ", rating: "վարկանիշ Google Maps-ում", inside: "Տանը", photo: "Լուսանկար" },
     units: { km: "կմ", m: "մ" }
   },
 
@@ -1014,6 +1021,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Alle Rechte vorbehalten",
       made: "Mit Liebe für die Berge gemacht"
     },
+    facts: { tbilisi: "von Tiflis", alt: "über dem Meer", pine: "bis zum Kiefernhain", rating: "Bewertung auf Google Maps", inside: "Im Haus", photo: "Foto" },
     units: { km: "km", m: "m" }
   },
 
@@ -1141,6 +1149,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Tous droits réservés",
       made: "Fait avec amour pour les montagnes"
     },
+    facts: { tbilisi: "de Tbilissi", alt: "d'altitude", pine: "jusqu'à la pinède", rating: "note sur Google Maps", inside: "Dans la maison", photo: "Photo" },
     units: { km: "km", m: "m" }
   },
 
@@ -1268,6 +1277,7 @@ window.I18N = {
       rights: "© 2026 Manglisi.vip — Todos los derechos reservados",
       made: "Hecho con amor por las montañas"
     },
+    facts: { tbilisi: "de Tiflis", alt: "de altitud", pine: "hasta el pinar", rating: "valoración en Google Maps", inside: "En la casa", photo: "Foto" },
     units: { km: "km", m: "m" }
   }
 };

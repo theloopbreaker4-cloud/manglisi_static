@@ -33,22 +33,20 @@ Plain static site — no build step required, no framework. Just HTML, CSS, vani
 ├── .htaccess               # Apache config (gzip, cache, security headers)
 │
 ├── assets/
-│   ├── style.css           # Single stylesheet
-│   ├── i18n.js             # Translations for homepage (7 languages)
-│   ├── app.js              # Front-end logic
-│   ├── favicon.svg
+│   ├── style.css           # Single stylesheet (design tokens, light + dark)
+│   ├── i18n.js             # Translations for homepage (10 languages)
+│   ├── app.js              # Homepage logic (language, theme, gallery)
+│   ├── theme.js            # Light/dark switch for blog and 404 pages
+│   ├── favicon.svg         # Mark: house with a pine
 │   ├── logo.svg            # Brand logo (light bg)
 │   ├── logo-light.svg      # Brand logo (dark bg)
-│   ├── icons.svg           # SVG icon sprite
-│   ├── flags.svg           # SVG flag sprite
-│   ├── bg-mountains.svg    # Animated forest/mountains background
-│   └── og/                 # Open Graph PNGs (1200×630)
+│   ├── blog/               # Text-free illustrations, one per article (SVG)
+│   └── og/                 # Social previews (1200×630)
 │       ├── og-main.png
-│       ├── og-blog.png
-│       └── og-<topic>.png  # one per blog article
+│       └── <lang>/<article>.jpg   # one per article and language
 │
 ├── img/
-│   └── cottage-01..09.jpg  # Property photos
+│   └── cottage-01..09.jpg  # Property photos (+ -900.webp versions for the page)
 │
 └── blog/
     ├── index.html          # RU blog index
